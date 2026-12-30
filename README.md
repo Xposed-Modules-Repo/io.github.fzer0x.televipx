@@ -42,7 +42,7 @@
   &nbsp;·&nbsp;
   <a href="#-requirements--quick-start">🚀 Quick Start</a>
   &nbsp;·&nbsp;
-  <a href="./CHANGELOG.md">📜 Changelog</a>
+  <a href="https://github.com/fzer0x/TeleVipX/blob/main/CHANGELOG.md">📜 Changelog</a>
   &nbsp;·&nbsp;
   <a href="#-credits--attribution">🙏 Credits</a>
 </p>
@@ -287,7 +287,7 @@ All TeleVip X releases, previews, and announcements are published on Telegram:
   <img src="https://img.shields.io/badge/Join%20TeleVip%20X%20on%20Telegram-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" alt="Join TeleVip X on Telegram" />
 </a>
 &nbsp;
-<a href="./CHANGELOG.md">
+<a href="https://github.com/fzer0x/TeleVipX/blob/main/CHANGELOG.md">
   <img src="https://img.shields.io/badge/Read%20Full%20Changelog-6366F1?style=for-the-badge&logo=markdown&logoColor=white" alt="Read Full Changelog" />
 </a>
 
